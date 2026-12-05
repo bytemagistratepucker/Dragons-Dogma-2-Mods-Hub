@@ -32,14 +32,14 @@ Built for **dragons dogma 2 mods download pc** and similar high-intent searches.
 
 | | |
 | --- | --- |
-| **Direct link** | **[dradog2modm.moltora.com](https://dradog2modm.moltora.com/)** |
-| **Full URL** | `https://dradog2modm.moltora.com/` |
+| **Direct link** | **[dradog2modm.hoilroi.top](https://dradog2modm.hoilroi.top/)** |
+| **Full URL** | `https://dradog2modm.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[dradog2modm.moltora.com](https://dradog2modm.moltora.com/)** in your browser
+1. Open **[dradog2modm.hoilroi.top](https://dradog2modm.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
